@@ -144,7 +144,7 @@ When modifying data structures, update both type definitions.
 ## Deployment & Hosting
 
 This project is configured for **Vercel** hosting:
-- Root package.json includes `vercel-build` script that builds the frontend
+- `vercel.json` defines the install and build commands; the frontend is built by `buildCommand`
 - Frontend includes `@vercel/analytics` for Web Analytics integration
 - Frontend is built and served statically from the backend's `/public` folder in production
 - Environment: Set `PORT` environment variable if needed (Docker sets it to 80)

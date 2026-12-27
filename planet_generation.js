@@ -4,7 +4,7 @@ import path from "path";
 import dotenv from "dotenv";
 dotenv.config({ path: ".env.development.local" });
 
-const OUTPUT_DIR = path.join(process.cwd(), "frontend/public/images/planets");
+const OUTPUT_DIR = path.join(process.cwd(), "assets/originals/planets");
 
 // List of planet prompts and their types
 const planetPrompts = [

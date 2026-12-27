@@ -3,6 +3,7 @@
   "outputDirectory": "frontend/dist",
   "installCommand": "npm install && cd backend && npm install",
   "devCommand": "npm run dev",
+  "regions": ["fra1"],
   "cleanUrls": true,
   "trailingSlash": false,
   "functions": {
