@@ -9,21 +9,20 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const baseDirs = [
-  path.join(__dirname, '../frontend/public/images/planets'),
-  path.join(__dirname, '../frontend/public/images/stars')
-];
+// Originali fuori da public/: nel deploy finiscono solo le versioni ridotte
+const kinds = ['planets', 'stars'];
 
 const sizes = [
   { name: 'thumbs', width: 64, height: 64 },
   { name: 'medium', width: 128, height: 128 }
 ];
 
-baseDirs.forEach((dir) => {
+kinds.forEach((kind) => {
+  const dir = path.join(__dirname, '../assets/originals', kind);
   fs.readdirSync(dir).forEach((file) => {
     if (!file.endsWith('.png')) return;
     sizes.forEach((size) => {
-      const outDir = path.join(dir, size.name);
+      const outDir = path.join(__dirname, '../frontend/public/images', kind, size.name);
       if (!fs.existsSync(outDir)) fs.mkdirSync(outDir);
       const inputPath = path.join(dir, file);
       const outputPath = path.join(outDir, file);
