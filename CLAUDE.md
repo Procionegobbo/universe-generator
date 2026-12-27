@@ -139,7 +139,7 @@ When modifying data structures, update both type definitions.
 
 ### Continuous Integration
 - **Workflow**: `.github/workflows/test.yml` – runs on push and pull requests targeting `master`
-- **Jobs**: `test-backend` (`npm test` in `/backend`) and `test-frontend` (`npm test` in `/frontend`), both on Node 24 with `npm ci`
+- **Jobs**: `test-backend` (`npm test` in `/backend`) and `test-frontend` (`npm test` in `/frontend`), both on Node 26 with `npm ci`
 
 ## Deployment & Hosting
 

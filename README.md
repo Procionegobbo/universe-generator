@@ -51,7 +51,7 @@ universe-generator/
 
 ### Prerequisites
 
-- Node.js 24 LTS (24.15 or later) and npm; 22.22.2+ also works
+- Node.js 26 LTS and npm
 
 ### Installation
 
