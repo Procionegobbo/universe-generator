@@ -186,7 +186,14 @@ describe('generation stability (golden fixture)', () => {
                     temperature: planet.temperature,
                     habitableZone: planet.habitableZone
                 }));
-                expect(stripped).toEqual(golden.planets);
+                // Node versions disagree on the last digit of the temperature
+                // (floating-point maths), so it alone is compared with a tolerance.
+                expect(stripped).toEqual(
+                    golden.planets.map((planet) => ({
+                        ...planet,
+                        temperature: expect.closeTo(planet.temperature, 9)
+                    }))
+                );
             });
         });
     });
