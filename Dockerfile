@@ -1,5 +1,5 @@
 # Build stage: Frontend
-FROM node:20-alpine as frontend-builder
+FROM node:24-alpine as frontend-builder
 WORKDIR /app
 COPY frontend/package*.json ./
 RUN npm install
@@ -7,7 +7,7 @@ COPY frontend/ .
 RUN npm run build
 
 # Build stage: Backend
-FROM node:20-alpine as backend-builder
+FROM node:24-alpine as backend-builder
 WORKDIR /app
 COPY backend/package*.json ./
 RUN npm install
@@ -15,7 +15,7 @@ COPY backend/ .
 RUN npm run build
 
 # Final stage: Production
-FROM node:20-alpine
+FROM node:24-alpine
 WORKDIR /app
 
 # Copy backend
