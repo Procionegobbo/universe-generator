@@ -8,6 +8,9 @@ export default defineConfig({
   // tests do not need it, and a global switch made the suite four times slower.
   // Interaction tests are named "*.dom.test.ts" and run under jsdom.
   test: {
+    // Node 26 ships its own `localStorage` global, undefined without a flag,
+    // which hides the jsdom one. Turn it off in the test workers.
+    execArgv: ['--no-experimental-webstorage'],
     projects: [
       {
         extends: true,

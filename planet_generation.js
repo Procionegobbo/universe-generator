@@ -2,7 +2,6 @@ import { writeFile } from "fs/promises";
 import Replicate from "replicate";
 import path from "path";
 import dotenv from "dotenv";
-import fetch from "node-fetch";
 dotenv.config({ path: ".env.development.local" });
 
 const OUTPUT_DIR = path.join(process.cwd(), "frontend/public/images/planets");

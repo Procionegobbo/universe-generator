@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.18",
-    "@types/node": "^25.2.3",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.0.0",
     "@vue/test-utils": "^2.5.0",
     "autoprefixer": "^10.4.24",
@@ -31,5 +31,8 @@
     "vite": "^8.0.16",
     "vitest": "^4.1.11",
     "vue-tsc": "^3.4.5"
+  },
+  "engines": {
+    "node": "26.x"
   }
 }
