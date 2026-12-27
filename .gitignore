@@ -57,3 +57,5 @@ __tests__/**/*.d.ts.map
 .claude/*
 !.claude/agents/
 .mcp.json
+.vercel
+.env*
